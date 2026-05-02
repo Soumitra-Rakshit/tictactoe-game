@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="difficultyOverlay" class="overlay">
+    <div class="overlay-card">
+        <h2>Choose Difficulty</h2>
+        <p>Select AI difficulty level.</p>
+        <div class="difficulty-buttons">
+            <button class="difficulty-btn" onclick="selectDifficulty('easy')">Easy</button>
+            <button class="difficulty-btn" onclick="selectDifficulty('medium')">Medium</button>
+            <button class="difficulty-btn" onclick="selectDifficulty('hard')">Hard</button>
+        </div>
+    </div>
+</div>
+
+<!-- End game result modal -->
+<div id="endGameModal" class="overlay hidden">
+    <div class="overlay-card end-game-card">
+        <h2 id="endGameTitle">Game Over!</h2>
+        <p id="endGameMessage" class="status">You won the game!</p>
+        <button class="primary-btn" onclick="resetGame()">Play Again</button>
+    </div>
+</div>
+
+<div id="preloader" class="overlay hidden">
+    <div class="overlay-card loader-card">
+        <div class="spinner"></div>
+        <p>Loading game experience...</p>
+    </div>
+</div>
+
+<div class="page-shell">
+    <header class="app-header">
+        <div>
+            <h1>⭕ Tic Tac Toe</h1>
+            <p class="subtitle">Classic game, modern twist.</p>
+        </div>
+        <div class="switch-row">
+            <button id="themeButton" class="control-btn" onclick="toggleDarkMode()">Dark Mode</button>
+            <button id="musicButton" class="control-btn" onclick="toggleMusic()">Music On</button>
+        </div>
+    </header>
+
+    <section class="status-panel">
+        <div>
+            <h2 id="turn">Turn: X</h2>
+            <p id="status" class="status">X starts first.</p>
+        </div>
+    </section>
+
+    <div id="board" class="board"></div>
+
+    <div class="action-panel">
+        <button class="primary-btn" onclick="resetGame()">Reset Game</button>
+    </div>
+    <footer class="app-footer">
+        <p>Developed by <a href="https://soumitrarakshit.com" target="_blank" rel="noopener">Soumitra Rakshit</a></p>
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
